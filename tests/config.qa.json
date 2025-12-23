@@ -1,0 +1,28 @@
+{
+  "environment": "qa",
+  "services": {
+    "api": {
+      "url": "http://qa-api.tesvolt-events.internal:8000",
+      "timeout": 45
+    }
+  },
+  "database": {
+    "host": "qa-postgres.tesvolt-events.internal",
+    "port": 5432,
+    "database": "event_enrollment_qa",
+    "username": "qa_test_user",
+    "password": "qa_secure_pass_2024"
+  },
+  "rabbitmq": {
+    "host": "qa-rabbitmq.tesvolt-events.internal",
+    "port": 5672,
+    "username": "qa_user",
+    "password": "qa_rabbit_pass"
+  },
+  "test_data": {
+    "admin_email": "qa-admin@tesvolt.com",
+    "admin_password": "QaAdmin@2024",
+    "test_user_prefix": "qa_testuser",
+    "test_email_domain": "qa-test.tesvolt.com"
+  }
+}

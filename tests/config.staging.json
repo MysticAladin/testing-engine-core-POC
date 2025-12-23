@@ -1,0 +1,28 @@
+{
+  "environment": "staging",
+  "services": {
+    "api": {
+      "url": "https://staging-api.tesvolt-events.com",
+      "timeout": 60
+    }
+  },
+  "database": {
+    "host": "staging-db.tesvolt-events.com",
+    "port": 5432,
+    "database": "event_enrollment_staging",
+    "username": "staging_readonly_user",
+    "password": "StgDb#Pass2024!"
+  },
+  "rabbitmq": {
+    "host": "staging-mq.tesvolt-events.com",
+    "port": 5672,
+    "username": "staging_user",
+    "password": "StgRabbit#2024"
+  },
+  "test_data": {
+    "admin_email": "staging-admin@tesvolt.com",
+    "admin_password": "StagingAdmin!2024",
+    "test_user_prefix": "stg_test",
+    "test_email_domain": "staging.tesvolt.com"
+  }
+}

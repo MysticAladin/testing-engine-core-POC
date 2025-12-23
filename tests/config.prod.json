@@ -1,0 +1,28 @@
+{
+  "environment": "production",
+  "services": {
+    "api": {
+      "url": "https://api.tesvolt-events.com",
+      "timeout": 90
+    }
+  },
+  "database": {
+    "host": "prod-db-primary.tesvolt-events.com",
+    "port": 5432,
+    "database": "event_enrollment_prod",
+    "username": "prod_readonly",
+    "password": "ProdDb$ecure2024#Readonly"
+  },
+  "rabbitmq": {
+    "host": "prod-mq-cluster.tesvolt-events.com",
+    "port": 5672,
+    "username": "prod_monitoring",
+    "password": "ProdRabbit$2024#Monitor"
+  },
+  "test_data": {
+    "admin_email": "prod-admin@tesvolt.com",
+    "admin_password": "ProdAdmin$2024!Secure",
+    "test_user_prefix": "prod_monitor",
+    "test_email_domain": "tesvolt.com"
+  }
+}

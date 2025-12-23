@@ -1,0 +1,28 @@
+{
+  "environment": "local",
+  "services": {
+    "api": {
+      "url": "http://localhost:8000",
+      "timeout": 30
+    }
+  },
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "database": "event_enrollment",
+    "username": "app_user",
+    "password": "app_pass"
+  },
+  "rabbitmq": {
+    "host": "localhost",
+    "port": 5672,
+    "username": "guest",
+    "password": "guest"
+  },
+  "test_data": {
+    "admin_email": "admin@example.com",
+    "admin_password": "admin123",
+    "test_user_prefix": "testuser",
+    "test_email_domain": "example.com"
+  }
+}
